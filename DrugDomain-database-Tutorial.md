@@ -1,13 +1,13 @@
 Welcome to the DrugDomain wiki!
 
-DrugDomain database includes two types of hierarchy: protein and molecule-centric. The complete lists of proteins and small molecules can be accessed through the top menu. The protein or molecule can be searched using the search field on the main page. The search can be conducted using UniProt (Q03181), PDB ligand (ATP) or DrugBank accessions (DB00171):
+DrugDomain database includes two types of hierarchy: protein and molecule-centric. The complete lists of proteins and small molecules can be accessed through the top menu. The protein or molecule can be searched using the search field on the main page or quick search field in the top menu. The search can be conducted using UniProt (P15056), PDB ligand (BAX), DrugBank accessions (DB00398) or SMILES formula (CNC(=O)c1cc(ccn1)Oc2ccc(cc2)NC(=O)Nc3ccc(c(c3)C(F)(F)F)Cl):
 <p align="center">
-<img width="800" alt="1" src="https://github.com/user-attachments/assets/0ce4ef9f-cc05-4e7f-aad4-c238669f698a" />
+<img width="800" alt="1" src="https://github.com/user-attachments/assets/508a4156-45a3-4d6c-8ae3-687d48597c1c" />
 </p>
 
-Search result for the UniProt accession P07949 (https://drugdomain.cs.ucf.edu/uniprots/P07949.html) is shown below. Each protein page includes UniProt accession, gene name, protein name and table of molecules and drugs that target this protein protein. The list of molecules includes links to DrugDomain data webpages, PDB ligand id, DrugBank, PubChem and ChEMBL accessions, molecule name, drug action data from DrugBank, affinity data from BindingDB:
+Search result (top part of the page) for the UniProt accession P15056 (https://drugdomain.cs.ucf.edu/uniprots/P15056.html) is shown below. Each protein page includes UniProt accession, gene name, protein name and table of molecules and drugs that target this protein protein. The list of molecules includes links to DrugDomain data webpages, PDB ligand id, DrugBank, PubChem and ChEMBL accessions, molecule name, drug action data from DrugBank, affinity data from BindingDB:
 <p align="center">
-<img width="800" alt="2" src="https://github.com/user-attachments/assets/01f2c4a6-571a-4c4c-8302-c3e220da85a8" />
+<img width="800" alt="2" src="https://github.com/user-attachments/assets/27867fe1-16b4-422b-a175-3c0d58f30ddc" />
 </p>
 
 Search result for the DrugBank accession DB00398 (https://drugdomain.cs.ucf.edu/molecules/drugbank/DB00398.html) and PDB ligand id BAX (https://drugdomain.cs.ucf.edu/molecules/pdb/BAX.html) is shown below. Each molecule page lists the molecule name, PDB ligand id, DrugBank, PubChem and ChEMBL accessions, InChI Key, SMILES formula, and ClassyFire chemical classification followed by the list of proteins that are targets for this molecule. The list of proteins includes links to DrugDomain data webpages, UniProt accession, drug action data from DrugBank, and affinity data from BindingDB:
