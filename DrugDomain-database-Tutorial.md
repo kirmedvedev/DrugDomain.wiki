@@ -1,43 +1,60 @@
 Welcome to the DrugDomain wiki!
 
 DrugDomain database includes two types of hierarchy: protein and molecule-centric. The complete lists of proteins and small molecules can be accessed through the top menu. The protein or molecule can be searched using the search field on the main page or quick search field in the top menu. The search can be conducted using UniProt (P15056), PDB ligand (BAX), DrugBank accessions (DB00398) or SMILES formula (CNC(=O)c1cc(ccn1)Oc2ccc(cc2)NC(=O)Nc3ccc(c(c3)C(F)(F)F)Cl):
+
 <p align="center">
 <img width="800" alt="1" src="https://github.com/user-attachments/assets/508a4156-45a3-4d6c-8ae3-687d48597c1c" />
 </p>
+
+**Fig. 1**
 
 Search result (top part of the page) for the UniProt accession P15056 (https://drugdomain.cs.ucf.edu/uniprots/P15056.html) is shown below. Each protein page includes UniProt accession, gene name, protein name and table of molecules and drugs that target this protein protein. The list of molecules includes links to DrugDomain data webpages, PDB ligand id, DrugBank, PubChem and ChEMBL accessions, molecule name, drug action data from DrugBank, affinity data from BindingDB:
 <p align="center">
 <img width="800" alt="2" src="https://github.com/user-attachments/assets/27867fe1-16b4-422b-a175-3c0d58f30ddc" />
 </p>
 
-Search result for the DrugBank accession DB00398 (https://drugdomain.cs.ucf.edu/molecules/drugbank/DB00398.html) and PDB ligand id BAX (https://drugdomain.cs.ucf.edu/molecules/pdb/BAX.html) is shown below. Each molecule page lists the molecule name, PDB ligand id, DrugBank, PubChem and ChEMBL accessions, InChI Key, SMILES formula, and ClassyFire chemical classification followed by the list of proteins that are targets for this molecule. The list of proteins includes links to DrugDomain data webpages, UniProt accession, drug action data from DrugBank, and affinity data from BindingDB:
+**Fig. 2**
+
+Search result for the DrugBank accession DB00398 (https://drugdomain.cs.ucf.edu/molecules/drugbank/DB00398.html) and PDB ligand id BAX (https://drugdomain.cs.ucf.edu/molecules/pdb/BAX.html) is shown below (Fig. 3). These accession numbers correspond to the drug Sorafenib. Each molecule page lists the molecule name, PDB ligand id, DrugBank, PubChem and ChEMBL accessions, InChI Key, SMILES formula, and ClassyFire chemical classification followed by the list of proteins that are targets for this molecule. The list of proteins includes links to DrugDomain data webpages, UniProt accession, protein name, drug action data from DrugBank, and affinity data from BindingDB:
 <p align="center">
-<img width="800" alt="3" src="https://github.com/user-attachments/assets/9a3353ea-81d2-4bae-8611-e00e45798442" />
+<img width="800" alt="3" src="https://github.com/user-attachments/assets/b51b32a6-259f-4376-a52b-193d68918df7" />
 </p>
 
-DrugDomain data webpage (for example: https://drugdomain.cs.ucf.edu/proteins/data/P07949_Q4J.html) contains molecule name, PDB ligand id, DrugBank, PubChem and ChEMBL accessions, InChI Key, SMILES formula, drug action and ClassyFire chemical classification followed by the table of PDB structures and/or AF models with target protein. The table contains different information depending on the availability of experimentally determined 3D protein structures together with a particular DrugBank molecule. For cases with known PDB structure that includes DrugBank molecule and target protein DrugDomain data webpage's table includes PDB accession linked to RCSB, downloadable PyMOL script, an indication that this interaction between molecule and protein target was confirmed experimentally, a list of ECOD domains interacting with the molecule with links to the ECOD database, names of corresponded ECOD X-groups (possible homology level) and 2D diagrams of ligand–protein interactions (LigPlots):
+**Fig. 3**
+
+When a user selects the second row in the table above (P35968_BAX), the corresponding DrugDomain data webpage is displayed: https://drugdomain.cs.ucf.edu/proteins/data/P35968_BAX.html (Fig. 4). It contains molecule name, PDB ligand id, DrugBank, PubChem and ChEMBL accessions, InChI Key, SMILES formula, drug action and ClassyFire chemical classification followed by the table of PDB structures and/or AF models with target protein. The table contains different information depending on the availability of experimentally determined 3D protein structures together with a particular DrugBank molecule. For cases with known PDB structure that includes DrugBank molecule and target protein DrugDomain data webpage's table includes PDB accession linked to RCSB, downloadable PyMOL script, an indication that this interaction between molecule and protein target was confirmed experimentally, a list of ECOD domains interacting with the molecule with links to the ECOD database, names of corresponded ECOD X-groups (possible homology level) and 2D diagrams of ligand–protein interactions (LigPlots):
 <p align="center">
-<img width="800" alt="4" src="https://github.com/user-attachments/assets/569e3d51-74b9-45fa-9052-c9ab4459415f" />
+<img width="800" alt="4" src="https://github.com/user-attachments/assets/2449246a-cb7d-4bda-87a1-26c3562e7fc6" />
 </p>
 
-The PyMOL script downloads the PDB structure from RCSB, colors ECOD domains by different colors, colors residues interacting with the molecule in magenta:
+**Fig. 4**
+
+The PyMOL script downloads the PDB structure from RCSB, colors ECOD domains by different colors, colors residues interacting with the molecule (BAX in this case) in magenta:
 <p align="center">
-<img width="800" alt="5" src="https://github.com/user-attachments/assets/f41025f3-264e-4841-b8b5-c4ca9de6468f" />
+<img width="800" alt="5" src="https://github.com/user-attachments/assets/542a8fe3-dc3b-4724-ac0c-fe8543f06287" />
 </p>
 
-DrugDomain data webpage for cases without experimental PDB structure (for example https://drugdomain.cs.ucf.edu/proteins/data/Q03181_F5A.html) includes AF accession, downloadable PyMOL script, an indication that this interaction between molecule and protein target was not confirmed experimentally (and was predicted), a list of ECOD domains interacting with the molecule with links to the AF-based ECOD database and names of corresponded ECOD X-groups:
+**Fig. 5**
+
+DrugDomain data webpage also includes link to list of drug binding-associated post-translational modifications (PTMs) where available (see above). When a user clicks the link, the corresponding DrugDomain data webpage is displayed: https://drugdomain.cs.ucf.edu/PTMs/data/P35968_DB00398_PTMs.html. Table here includes information about each PTM and links to PyMOL sessions with models of modified proteins generated by AlphaFold3, RoseTTAFold All-Atom or Chai-1. PyMOL sessions include mapped ECOD domains shown in various colors and modified residue and ligand (BAX in this case) shown in magenta:
 <p align="center">
-<img width="800" alt="6" src="https://github.com/user-attachments/assets/85b9d9c1-bae4-49c6-b81e-1699375bc33d" />
+<img width="800" alt="6" src="https://github.com/user-attachments/assets/ae590504-cc45-4f98-9a65-b603cd236feb" />
+<img width="800" alt="7" src="https://github.com/user-attachments/assets/23a7b4d5-65e7-45c3-8ddc-2f0f1bc153ab" />
 </p>
 
-The PyMOL script in these cases includes the AF model, colors it by ECOD domains, colors residues interacting with the molecule in magenta:
+**Fig. 6 and 7**
+
+DrugDomain database also includes cases without experimental PDB structure. When a user selects the first row in the table on Fig. 3 (P35916_BAX), the corresponding DrugDomain data webpage is displayed: https://drugdomain.cs.ucf.edu/proteins/data/P35916_BAX.html (Fig. 8). It includes AF accession, downloadable PyMOL script, an indication that this interaction between molecule and protein target was not confirmed experimentally (and was predicted), a list of ECOD domains interacting with the molecule with links to the AF-based ECOD database and names of corresponded ECOD X-groups:
 <p align="center">
-<img width="800" alt="7" src="https://github.com/user-attachments/assets/ebd8cd81-1d4e-4aea-834c-f96bfe8446aa" />
+<img width="800" alt="8" src="https://github.com/user-attachments/assets/a53cb93f-5e08-48fb-9638-8610de738f90" />
 </p>
 
-DrugDomain data webpage also includes link to list of drug binding-associated post-translational modifications (PTMs) where available (see above). For example: https://drugdomain.cs.ucf.edu/PTMs/data/P68104_DB04315_PTMs.html. This table includes information about each PTM and links to PyMOL sessions with models of modified proteins generated by AlphaFold3, RoseTTAFold All-Atom or Chai-1. PyMOL sessions include mapped ECOD domains shown in various colors and modified residue and ligand shown in magenta:
+**Fig. 8**
+
+The PyMOL script in these cases includes the AF model, colors it by ECOD domains, colors residues interacting with the molecule (BAX in this case) in magenta:
 <p align="center">
-<img width="800" alt="8" src="https://github.com/user-attachments/assets/4d3e3c65-bef5-48b2-be5b-e9509348dbb4" />
-<img width="800" alt="9" src="https://github.com/user-attachments/assets/7d70709c-a6b0-48cc-b7bd-d4207a6e7a37" />
+<img width="800" alt="9" src="https://github.com/user-attachments/assets/928bd9c5-e900-420e-b8b1-f442b670728d" />
 </p>
+
+**Fig. 9**
 
